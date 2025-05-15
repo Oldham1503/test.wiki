@@ -1,4 +1,3 @@
-# ADD/MODIFY FUNCTIONALITY
 This user guide provides step-by-step instructions on how to use the add/modify functionality. It explains how to locate the add/modify functions, how to add compliance to a property, set the event schedule, and customise the frequency. The guide also covers how to modify existing modules.
 
 Tip: Please note this functionality is permission based, therefore if you can’t see these buttons, you may not have the relevant permissions, if you believe you should have access to this please speak to your relevant Account Manager and/or contact “[Support@C365cloud.co.uk](mailto:Support@C365cloud.co.uk)”
