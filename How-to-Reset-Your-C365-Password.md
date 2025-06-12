@@ -1,5 +1,4 @@
 # How to Reset Your C365 Password
-#### [Made by C365 Helpdesk with Scribe](https://scribehow.com/shared/How_to_Reset_Your_C365_Password__A947kbSKReaozIcGDkKgyQ)
 This guide provides step-by-step instructions on how to reset your C365 password.
 
 1\. If you receive the error message **Username/Password not correct** and your username is correct you can change your password by selecting **Forgotten your Password?**
