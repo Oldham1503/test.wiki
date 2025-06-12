@@ -1,4 +1,3 @@
-# How to Reset Your C365 Password
 This guide provides step-by-step instructions on how to reset your C365 password.
 
 1\. If you receive the error message **Username/Password not correct** and your username is correct you can change your password by selecting **Forgotten your Password?**
